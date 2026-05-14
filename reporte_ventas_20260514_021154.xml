@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reporte_ventas>
+  <fecha_generacion>2026-05-14 02:11:54</fecha_generacion>
+  <venta id="1">
+    <producto>Laptop HP Pavilion</producto>
+    <cantidad>2</cantidad>
+    <precio_unitario>850.00</precio_unitario>
+    <total>1700.00</total>
+    <fecha>2026-05-01</fecha>
+  </venta>
+  <venta id="2">
+    <producto>Monitor Dell 27"</producto>
+    <cantidad>5</cantidad>
+    <precio_unitario>250.00</precio_unitario>
+    <total>1250.00</total>
+    <fecha>2026-05-02</fecha>
+  </venta>
+  <venta id="3">
+    <producto>Teclado Mecánico RGB</producto>
+    <cantidad>10</cantidad>
+    <precio_unitario>45.99</precio_unitario>
+    <total>459.90</total>
+    <fecha>2026-05-03</fecha>
+  </venta>
+  <venta id="4">
+    <producto>Mouse Inalámbrico Logitech</producto>
+    <cantidad>15</cantidad>
+    <precio_unitario>29.50</precio_unitario>
+    <total>442.50</total>
+    <fecha>2026-05-04</fecha>
+  </venta>
+  <venta id="5">
+    <producto>Disco Duro SSD 1TB</producto>
+    <cantidad>8</cantidad>
+    <precio_unitario>110.00</precio_unitario>
+    <total>880.00</total>
+    <fecha>2026-05-05</fecha>
+  </venta>
+  <resumen>
+    <gran_total>4732.40</gran_total>
+  </resumen>
+</reporte_ventas>
